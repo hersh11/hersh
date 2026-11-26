@@ -9,7 +9,7 @@ export function Card({ className, children }: { className?: string; children: Re
     <div
       className={cn(
         "rounded-lg bg-gradient-to-r from-neutral-200 to-zinc-200 p-4 shadow-xl",
-        "dark:from-neutral-800 dark:to-zinc-800",
+        "dark:from-neutral-950 dark:to-zinc-900 dark:ring-1 dark:ring-zinc-800",
         className,
       )}
     >
@@ -22,7 +22,7 @@ export function Card({ className, children }: { className?: string; children: Re
 export function PageHeader({ title, children }: { title: string; children?: React.ReactNode }) {
   return (
     <div>
-      <h1 className="m-0 mb-3 text-4xl leading-none font-extrabold text-zinc-900 dark:text-zinc-200">
+      <h1 className="m-0 mb-3 font-display text-4xl leading-none text-zinc-900 dark:text-zinc-200">
         {title}
       </h1>
       {children && (

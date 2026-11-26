@@ -25,7 +25,7 @@ function Row({
       href={url}
       target="_blank"
       rel="noreferrer"
-      className="flex items-center gap-3 rounded-lg p-2 duration-200 hover:-translate-y-0.5 hover:bg-zinc-100/60 hover:shadow-lg dark:hover:bg-zinc-900/60"
+      className="flex items-center gap-3 rounded-lg p-2 duration-200 hover:-translate-y-0.5 hover:bg-zinc-100/60 hover:shadow-lg dark:hover:bg-black/60"
     >
       <span className="w-5 shrink-0 text-right text-sm text-zinc-500 tabular-nums">{index + 1}</span>
       <span className="min-w-0 flex-1">

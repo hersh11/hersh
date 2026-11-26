@@ -27,7 +27,7 @@ export function PostList({ posts, tags }: { posts: BlogPost[]; tags: { tag: stri
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search posts"
           aria-label="Search posts"
-          className="w-full rounded-lg border border-zinc-300 bg-transparent px-4 py-2.5 text-sm text-zinc-800 placeholder:text-zinc-500 focus:border-zinc-500 focus:outline-none dark:border-zinc-700 dark:text-zinc-200"
+          className="w-full rounded-lg border border-zinc-300 bg-transparent px-4 py-2.5 text-sm text-zinc-800 placeholder:text-zinc-500 focus:border-zinc-500 focus:outline-none dark:border-zinc-800 dark:text-zinc-200"
         />
 
         {tags.length > 0 && (
@@ -75,7 +75,7 @@ function TagButton({
         "rounded-full px-3 py-1 text-xs transition-colors",
         active
           ? "bg-zinc-800 text-zinc-100 dark:bg-zinc-200 dark:text-zinc-900"
-          : "bg-zinc-200 text-zinc-700 hover:bg-zinc-300 dark:bg-zinc-800 dark:text-zinc-300 dark:hover:bg-zinc-700",
+          : "bg-zinc-200 text-zinc-700 hover:bg-zinc-300 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:bg-zinc-800",
       )}
     >
       {children}

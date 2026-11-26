@@ -210,7 +210,7 @@ export function CommandPaletteProvider({
 
       {isOpen && (
         <div
-          className="fixed inset-0 z-100 flex items-start justify-center bg-zinc-800/30 p-4 pt-[14vh] backdrop-blur"
+          className="fixed inset-0 z-100 flex items-start justify-center bg-zinc-800/30 p-4 pt-[14vh] backdrop-blur dark:bg-black/60"
           onClick={close}
           role="presentation"
         >
@@ -219,7 +219,7 @@ export function CommandPaletteProvider({
             aria-modal="true"
             aria-label="Command palette"
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-xl overflow-hidden rounded-lg bg-zinc-100 shadow-xl dark:bg-zinc-900"
+            className="w-full max-w-xl overflow-hidden rounded-lg bg-zinc-100 shadow-xl dark:bg-zinc-950 dark:ring-1 dark:ring-zinc-800"
           >
             <div className="flex items-center gap-3 border-b border-zinc-300 px-3 dark:border-zinc-800">
               <FiSearch size="1rem" className="shrink-0 text-zinc-500" aria-hidden />
@@ -256,7 +256,7 @@ export function CommandPaletteProvider({
                       onClick={action.perform}
                       className={cn(
                         "flex w-full items-center justify-between px-3 py-2 text-left transition-all duration-200",
-                        i === activeIndex ? "bg-zinc-200 dark:bg-zinc-800" : "bg-transparent",
+                        i === activeIndex ? "bg-zinc-200 dark:bg-zinc-900" : "bg-transparent",
                       )}
                     >
                       <span className="flex items-center gap-3 text-sm text-zinc-900 dark:text-zinc-200">
@@ -267,7 +267,7 @@ export function CommandPaletteProvider({
                         )}
                       </span>
                       {action.shortcut && (
-                        <kbd className="ml-2 h-fit rounded bg-zinc-300 px-2 py-1 text-xs text-zinc-600 dark:bg-zinc-700 dark:text-zinc-300">
+                        <kbd className="ml-2 h-fit rounded bg-zinc-300 px-2 py-1 text-xs text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300">
                           {action.shortcut}
                         </kbd>
                       )}

@@ -28,7 +28,7 @@ export default function LinksPage() {
                 href={link.url}
                 target={link.url.startsWith("mailto:") ? undefined : "_blank"}
                 rel="noreferrer"
-                className="flex w-full items-center justify-between rounded-lg bg-zinc-100/60 p-2 no-underline duration-200 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900/60"
+                className="flex w-full items-center justify-between rounded-lg bg-zinc-100/60 p-2 no-underline duration-200 hover:-translate-y-1 hover:shadow-lg dark:bg-black/60"
               >
                 <span className="m-0 text-sm text-zinc-800 lg:text-base dark:text-zinc-300">
                   {link.name} <span className="text-zinc-500 dark:text-zinc-600">{" // "}</span>{" "}

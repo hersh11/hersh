@@ -62,7 +62,7 @@ export default async function PostPage({ params }: Props) {
             {post.tags.length > 0 && (
               <ul className="m-0 flex list-none flex-wrap gap-1.5 p-0">
                 {post.tags.map((tag) => (
-                  <li key={tag} className="rounded bg-zinc-200 px-2 py-0.5 dark:bg-zinc-800">
+                  <li key={tag} className="rounded bg-zinc-200 px-2 py-0.5 dark:bg-zinc-900">
                     {tag}
                   </li>
                 ))}

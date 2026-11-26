@@ -12,7 +12,7 @@ const button =
   "flex shrink-0 items-center justify-center rounded p-2 text-zinc-100 shadow transition " +
   "duration-300 ease-in-out hover:scale-110 hover:shadow-xl";
 
-const idle = "bg-zinc-700 hover:bg-zinc-800 dark:bg-zinc-800 dark:hover:bg-zinc-700";
+const idle = "bg-zinc-700 hover:bg-zinc-800 dark:bg-zinc-900 dark:ring-1 dark:ring-zinc-800 dark:hover:bg-zinc-800";
 const active = "bg-zinc-800 dark:bg-zinc-700";
 
 /**
@@ -29,7 +29,7 @@ export function MobileNav() {
       <nav
         aria-label="Main"
         className="flex items-center gap-3 rounded-lg bg-zinc-500/60 py-2 pr-2 pl-3 shadow-xl
-                   backdrop-blur dark:bg-zinc-800/70"
+                   backdrop-blur dark:bg-zinc-900/80 dark:ring-1 dark:ring-zinc-800"
       >
         <div className="flex flex-1 gap-3 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {navItems.map((item) => (

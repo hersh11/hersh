@@ -8,6 +8,7 @@
 
 @theme {
   --font-sans: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-uncial-antiqua), ui-serif, Georgia, serif;
   --font-mono: ui-monospace, "SFMono-Regular", "Menlo", monospace;
 }
 
@@ -19,7 +20,7 @@
   }
 
   body {
-    @apply bg-zinc-100 text-zinc-800 antialiased dark:bg-zinc-900 dark:text-zinc-300;
+    @apply bg-zinc-100 text-zinc-800 antialiased dark:bg-black dark:text-zinc-300;
     font-family: var(--font-sans);
   }
 
@@ -42,13 +43,53 @@
     scrollbar-color: var(--color-zinc-400) transparent;
   }
   .dark * {
-    scrollbar-color: var(--color-zinc-700) transparent;
+    scrollbar-color: var(--color-zinc-800) transparent;
   }
 
   /* Offset anchored headings so they don't hide under the top of the viewport. */
   :target {
     scroll-margin-top: 6rem;
   }
+}
+
+/* Alpha masks let the same ink ornaments follow the current theme colour. */
+.ornament-rose-band {
+  mask-image: url("/ornaments/rose-band.svg");
+  mask-repeat: repeat-x;
+  mask-size: auto 100%;
+  mask-position: 0 0;
+}
+.ornament-rose-band-bottom {
+  mask-image: url("/ornaments/rose-band-bottom.svg");
+}
+.ornament-lily {
+  mask-image: url("/ornaments/lily-corner.svg"), radial-gradient(farthest-side at 0 0, #000 45%, transparent 100%);
+  mask-composite: intersect;
+  mask-repeat: no-repeat;
+  mask-size: contain, 100% 100%;
+  mask-position: 0 0;
+}
+.ornament-rose-corner {
+  mask-image: url("/ornaments/rose-corner.svg"), radial-gradient(farthest-side at 0 0, #000 45%, transparent 100%);
+  mask-composite: intersect;
+  mask-repeat: no-repeat;
+  mask-size: contain, 100% 100%;
+  mask-position: 0 0;
+}
+.ornament-rose-corner-open {
+  mask-image: url("/ornaments/rose-corner-open.svg"), radial-gradient(farthest-side at 0 0, #000 45%, transparent 100%);
+  mask-composite: intersect;
+  mask-repeat: no-repeat;
+  mask-size: contain, 100% 100%;
+  mask-position: 0 0;
+}
+.ornament-divider {
+  /* One tile centred, with the repeats fading out towards both ends. */
+  mask-image: url("/ornaments/rose-divider.svg"), linear-gradient(to right, transparent, #000 25%, #000 75%, transparent);
+  mask-composite: intersect;
+  mask-repeat: repeat-x, no-repeat;
+  mask-size: auto 100%, 100% 100%;
+  mask-position: center, 0 0;
 }
 
 /* Anchor links added to headings by rehype-autolink-headings.
@@ -129,7 +170,7 @@ span[data-rehype-pretty-code-figure] {
   @apply inline;
 }
 span[data-rehype-pretty-code-figure] > code {
-  @apply inline rounded bg-zinc-200 px-1.5 py-0.5 font-mono text-[0.85em] dark:bg-zinc-800;
+  @apply inline rounded bg-zinc-200 px-1.5 py-0.5 font-mono text-[0.85em] dark:bg-zinc-900;
 }
 /* Inline code takes the surrounding text colour rather than a shiki theme. */
 span[data-rehype-pretty-code-figure] > code,

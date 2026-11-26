@@ -37,7 +37,7 @@ export function Section({
     <section className={`flex w-full flex-col gap-6 ${last ? "mb-10" : "mb-20"}`}>
       <h2
         id={id}
-        className="m-0 text-[2.5rem] leading-none font-extrabold text-zinc-900 dark:text-zinc-200"
+        className="m-0 font-display text-[2.5rem] leading-none text-zinc-900 dark:text-zinc-200"
       >
         {title}
       </h2>
@@ -65,11 +65,11 @@ export function Section({
 export const gradientFrame =
   "block w-full rounded-lg bg-gradient-to-r from-zinc-500 to-stone-500 p-1 no-underline " +
   "shadow-lg shadow-zinc-800/10 duration-300 hover:scale-[103%] hover:shadow-xl " +
-  "dark:shadow-zinc-200/10 dark:hover:shadow-zinc-200/10";
+  "dark:shadow-zinc-200/10 dark:hover:shadow-zinc-200/10 dark:from-zinc-600 dark:to-stone-600";
 
 export function GradientCardInner({ children }: { children: React.ReactNode }) {
   return (
-    <div className="flex h-full cursor-pointer flex-col justify-between gap-4 rounded-lg bg-zinc-200 p-4 dark:bg-zinc-800">
+    <div className="flex h-full cursor-pointer flex-col justify-between gap-4 rounded-lg bg-zinc-200 p-4 dark:bg-zinc-950">
       {children}
     </div>
   );

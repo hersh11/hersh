@@ -14,7 +14,7 @@ const button =
   "duration-300 ease-in-out hover:scale-110 hover:shadow-xl " +
   "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-500";
 
-const idle = "bg-zinc-700 hover:bg-zinc-800 dark:bg-zinc-800 dark:hover:bg-zinc-700";
+const idle = "bg-zinc-700 hover:bg-zinc-800 dark:bg-zinc-900 dark:ring-1 dark:ring-zinc-800 dark:hover:bg-zinc-800";
 const active = "bg-zinc-800 dark:bg-zinc-700";
 
 /** Fixed vertical rail down the left edge. Hidden below `md` — see MobileNav. */
@@ -79,7 +79,7 @@ function Tooltip({ children }: { children: React.ReactNode }) {
       role="tooltip"
       className="pointer-events-none absolute left-full z-50 ml-2 w-max rounded bg-zinc-800
                  px-2.5 py-2.5 text-xs leading-none whitespace-nowrap text-zinc-200 opacity-0
-                 shadow-xl transition-opacity group-hover:opacity-100 dark:bg-zinc-700"
+                 shadow-xl transition-opacity group-hover:opacity-100 dark:bg-zinc-800"
     >
       {children}
     </span>

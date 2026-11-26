@@ -112,7 +112,7 @@ export default async function GuestbookPage() {
                 className="mt-0.5 h-8 w-8 shrink-0 rounded-full"
               />
             ) : (
-              <span className="mt-0.5 h-8 w-8 shrink-0 rounded-full bg-zinc-300 dark:bg-zinc-700" />
+              <span className="mt-0.5 h-8 w-8 shrink-0 rounded-full bg-zinc-300 dark:bg-zinc-800" />
             )}
 
             <div className="min-w-0 flex-1">
