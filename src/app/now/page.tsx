@@ -14,7 +14,7 @@ export default function NowPage() {
   const { content, updated } = getContentPage("now");
 
   return (
-    <PageShell>
+    <PageShell frame="lily">
       <Prose>
         <Mdx source={content} />
       </Prose>

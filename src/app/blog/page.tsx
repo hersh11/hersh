@@ -31,7 +31,7 @@ export default async function BlogPage() {
 
   if (posts.length === 0) {
     return (
-      <PageShell>
+      <PageShell frame="lily">
         <PageHeader title="Blog">
           Nothing here yet.
           {mediumProfile && (
@@ -46,7 +46,7 @@ export default async function BlogPage() {
   }
 
   return (
-    <PageShell>
+    <PageShell frame="lily">
       <PageHeader title="Blog">
         {posts.length} {posts.length === 1 ? "post" : "posts"} on what I&apos;m building and learning.
         {mediumProfile && (

@@ -13,7 +13,7 @@ export default async function HomePage() {
 
   return (
     <PageShell>
-      <section className="mb-20 flex w-full flex-col-reverse items-start justify-between gap-4 md:flex-row md:gap-8 lg:gap-14">
+      <section className="mb-20 flex w-full flex-col-reverse items-start justify-between gap-4 md:flex-row md:gap-12 lg:gap-14">
         <div className="leading-none">
           <h1 className="m-0 font-display text-[2.5rem] text-zinc-900 dark:text-zinc-200">
             {site.name}
@@ -38,7 +38,7 @@ export default async function HomePage() {
           )}
         </div>
 
-        <div className="relative h-32 w-32 shrink-0">
+        <div className="relative mb-10 ml-10 h-32 w-32 shrink-0 md:mr-10 md:mb-0 md:ml-0">
           <Image
             src={site.avatar}
             alt=""
@@ -48,13 +48,13 @@ export default async function HomePage() {
             className="m-0 h-32 w-32 rounded-full shadow-xl grayscale"
           />
           <Image
-            src="/ornaments/rose-corsage.png"
+            src="/ornaments/rose-wreath.png"
             alt=""
             aria-hidden="true"
-            width={317}
-            height={360}
+            width={480}
+            height={480}
             unoptimized
-            className="pointer-events-none absolute -right-4 -bottom-1 h-auto w-16 select-none md:-right-5 md:-bottom-4 md:w-20 drop-shadow-lg"
+            className="pointer-events-none absolute top-1/2 left-1/2 h-auto w-[213px] max-w-none -translate-x-1/2 -translate-y-1/2 select-none"
           />
         </div>
       </section>

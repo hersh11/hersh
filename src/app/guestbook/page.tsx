@@ -43,7 +43,7 @@ export default async function GuestbookPage() {
   const isOwner = myId !== null && myId === site.githubId;
 
   return (
-    <PageShell>
+    <PageShell frame="rose">
       <PageHeader title="Guestbook">
         Say hi, recommend a song or an anime, or leave whatever you like.
       </PageHeader>

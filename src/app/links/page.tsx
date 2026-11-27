@@ -10,7 +10,7 @@ export const metadata = pageMetadata({
 
 export default function LinksPage() {
   return (
-    <PageShell>
+    <PageShell frame="rose-open">
       <PageHeader title="Links">
         Everywhere you can find me online, though email is still the quickest.
       </PageHeader>

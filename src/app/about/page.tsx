@@ -13,7 +13,7 @@ export default function AboutPage() {
   const { content } = getContentPage("about");
 
   return (
-    <PageShell>
+    <PageShell frame="rose">
       <Prose>
         <Mdx source={content} />
       </Prose>
