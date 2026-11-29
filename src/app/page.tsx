@@ -7,12 +7,36 @@ import { Projects } from "@/components/projects";
 import { LilyFrame, OrnateFrame, RoseDivider } from "@/components/ornaments";
 import { getBlogPosts } from "@/lib/blog";
 import { site } from "@/lib/site";
+import { links } from "@/lib/links";
+
+// Profiles that are unambiguously me. Email, the resume PDF and Discord are left out.
+const profileNames = new Set(["GitHub", "LinkedIn", "Medium", "X", "Instagram"]);
 
 export default async function HomePage() {
   const recent = (await getBlogPosts()).slice(0, 3);
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: site.fullName,
+    alternateName: site.name,
+    url: site.url,
+    image: site.avatar,
+    jobTitle: site.role,
+    ...(site.affiliation
+      ? { affiliation: { "@type": "Organization", name: site.affiliation as string } }
+      : {}),
+    sameAs: links.filter((l) => profileNames.has(l.name)).map((l) => l.url),
+  };
+
   return (
     <PageShell>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <section className="mb-20 flex w-full flex-col-reverse items-start justify-between gap-4 md:flex-row md:gap-12 lg:gap-14">
         <div className="leading-none">
           <h1 className="m-0 font-display text-[2.5rem] text-zinc-900 dark:text-zinc-200">

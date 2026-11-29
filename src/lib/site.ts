@@ -6,6 +6,13 @@
 export const site = {
   // ---- identity -----------------------------------------------------------
   name: "Harsh",
+  /** Full name, used in the Person structured data (JSON-LD) on the home page. */
+  fullName: "Harsh Narain",
+  /**
+   * School or company for the Person structured data's `affiliation`.
+   * Leave "" and the field is left out. Fill this in with the real name.
+   */
+  affiliation: "",
   /** Used in the browser tab as `harsh // about`. Keep it lowercase and short. */
   handle: "harsh",
   role: "Web dev and AI/ML",
